@@ -1,1 +1,1 @@
-Welcome to the Civic-Watch wiki!     # View Page  ------------------------------>
+Welcome to the Civic-Watch wiki!              View Page  ------------------------------>
