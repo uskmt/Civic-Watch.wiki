@@ -1,9 +1,6 @@
 # **Welcome!**
 
-
-<a href="https://www.hitwebcounter.com" target="_blank">
-<img src="https://hitwebcounter.com/counter/counter.php?page=7217379&style=0021&nbdigits=8&type=page&initCount=0" title="User Stats" Alt="PHP Hits Count"   border="0" >
-</a>                                    
+[![PHP Hits Count](https://hitwebcounter.com/counter/counter.php?page=7217379&style=0021&nbdigits=8&type=page&initCount=0 "User Stats")](https://www.hitwebcounter.com)
                 
 <li><a href="http://city.udn.com/62934/6925860"> 少一點口水 多點汗水 世界會更好 </a></li>
 
