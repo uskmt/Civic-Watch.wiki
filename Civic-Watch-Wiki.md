@@ -4,8 +4,7 @@
 <li><a href="http://city.udn.com/62934/6925860"> 少一點口水 多點汗水 世界會更好 </a></li>
 
 
-<li><a href="https://github.com/uskmt/Civic-Watch/wiki/%E7%88%B6%E6%AF%8D-%E5%AD%A9%E5%AD%90-%E7%A5%88%E7%A6%B1
-"> 父母 孩子 祈禱 </a></li>
+<li><a href="Civic-Watch/_posts/2020-03-28-post.md"> 父母 孩子 祈禱 </a></li>
 
 <li><a href="https://github.com/uskmt/Civic-Watch/wiki/%E6%89%BE%E4%B8%8A%E9%96%80%E7%9A%84%E8%89%B2%E8%AA%98"> 找上門的色誘 </a></li>
 
