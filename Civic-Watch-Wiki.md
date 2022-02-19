@@ -13,3 +13,4 @@
 <li><a href="https://github.com/uskmt/Civic-Watch/blob/master/_posts/2020-03-27-first-post1.md">詐騙高手的操作</a></li>
 <li><a href="http://city.udn.com/62934/6991414">台灣不是詐騙 仇恨共同體</a>
 </li>
+<li><a href="https://city.udn.com/62934/7157135">Report Hate Crime</a></li>
