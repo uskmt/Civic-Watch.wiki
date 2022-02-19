@@ -14,3 +14,4 @@
 <li><a href="http://city.udn.com/62934/6991414">台灣不是詐騙 仇恨共同體</a>
 </li>
 <li><a href="https://city.udn.com/62934/7157135">Report Hate Crime</a></li>
+<li><a href="https://city.udn.com/62934/7157577> 面對 揭發</a></li>
